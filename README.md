@@ -64,6 +64,14 @@ In my research, AEO refers to Agent Ecosystem Optimization, distinct from Answer
 
 ## Publications | 研究成果
 
+### [秋鲸研究文库 | Qiujing Research](https://github.com/QiujingQuinn/qiujing-research)
+
+个人原创研究文章、技术分析、产业观察及专题研究报告。
+
+Original research articles, technical analyses, industry insights, and research reports.
+
+[进入研究文库 | Explore Research →](https://github.com/QiujingQuinn/qiujing-research)
+
 Research articles, technical analyses, industry insights, and research reports.
 
 持续发布专业研究文章、技术机制分析、产业生态观察与专题研究报告。
