@@ -32,12 +32,19 @@ AEO is used here as a research working definition for Agent Ecosystem Optimizati
 
 **[秋鲸研究文库 | Qiujing Research](https://github.com/QiujingQuinn/qiujing-research)**
 
-个人原创研究文章、技术机制分析、产业观察与专题研究报告。已发布研究提供中英文版本。
+个人原创研究文章、技术机制分析、产业观察与专题研究报告，并沉淀已公开研究框架及实验研究。已发布文章提供中英文版本。
 
-Original research articles, technical analyses, industry observations, and research reports. Published research is available in Chinese and English.
+Original research articles, technical analyses, industry observations, research reports, and indexes of published research frameworks and experiments. Published articles are available in Chinese and English.
 
-- [企业 GEO 工程化实践 | Enterprise GEO Engineering Practice](https://github.com/QiujingQuinn/qiujing-research/tree/main/GEO/engineering-practice)
+- [GEO 研究 | Generative Engine Optimization Research](https://github.com/QiujingQuinn/qiujing-research/tree/main/GEO)
 - [AEO 研究 | Agent Ecosystem Optimization Research](https://github.com/QiujingQuinn/qiujing-research/tree/main/AEO)
+
+- [AI 购物与智能体商业 | AI Shopping & Agentic Commerce Research](https://github.com/QiujingQuinn/qiujing-research/tree/main/Agentic-Commerce)
+
+### Research Assets | 研究资产
+
+- [公开研究框架 | Research Frameworks](https://github.com/QiujingQuinn/qiujing-research/tree/main/Frameworks)
+- [实验研究 | Research Experiments](https://github.com/QiujingQuinn/qiujing-research/tree/main/Experiments)
 
 ## Research Principles | 研究原则
 
