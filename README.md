@@ -38,7 +38,6 @@ Original research articles, technical analyses, industry observations, research 
 
 - [GEO 研究 | Generative Engine Optimization Research](https://github.com/QiujingQuinn/qiujing-research/tree/main/GEO)
 - [AEO 研究 | Agent Ecosystem Optimization Research](https://github.com/QiujingQuinn/qiujing-research/tree/main/AEO)
-
 - [AI 购物与智能体商业 | AI Shopping & Agentic Commerce Research](https://github.com/QiujingQuinn/qiujing-research/tree/main/Agentic-Commerce)
 
 ### Research Assets | 研究资产
@@ -46,11 +45,26 @@ Original research articles, technical analyses, industry observations, research 
 - [公开研究框架 | Research Frameworks](https://github.com/QiujingQuinn/qiujing-research/tree/main/Frameworks)
 - [实验研究 | Research Experiments](https://github.com/QiujingQuinn/qiujing-research/tree/main/Experiments)
 
+### Research Code | 研究代码
+
+- [Claim Matrix 验证程序 / Validator](https://github.com/QiujingQuinn/qiujing-research/blob/main/GEO/engineering-practice/05/validate_claim_matrix.py) · [合成数据 / Synthetic fixture](https://github.com/QiujingQuinn/qiujing-research/blob/main/GEO/engineering-practice/05/claim-matrix.synthetic.json)
+
+研究配套脚本，不是独立软件发行；原文报告的合成验证不等于真实业务效果。 / Research companion scripts, not a standalone software release; reported synthetic validation does not establish real business outcomes.
+
 ## Research Principles | 研究原则
 
 证据驱动、技术严谨、独立思考、商业应用价值与长期研究视角。
 
 Evidence-driven research, technical rigor, independent thinking, business relevance, and a long-term perspective.
+
+研究与工程并行，关注实证评估、学术复现、可运行研究代码、开放研究资产及可信治理。独立软件和数据仅在实际发布、许可明确后列为成果。
+
+Research and engineering go hand in hand, emphasizing empirical evaluation, replication, runnable research code, open research assets and trustworthy governance. Standalone software and datasets are listed only after actual release with clear permissions.
+
+- [术语表 / Glossary](https://github.com/QiujingQuinn/qiujing-research/blob/main/GLOSSARY.md)
+- [研究伦理 / Research Ethics](https://github.com/QiujingQuinn/qiujing-research/blob/main/RESEARCH_ETHICS.md)
+- [贡献、复现与纠错 / Contributing, replication and corrections](https://github.com/QiujingQuinn/qiujing-research/blob/main/CONTRIBUTING.md)
+- [研究引用 / Citation metadata](https://github.com/QiujingQuinn/qiujing-research/blob/main/CITATION.cff)
 
 ## Connect | 个人平台
 
