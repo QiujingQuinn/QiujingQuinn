@@ -6,6 +6,15 @@
 
 Exploring how AI reshapes information discovery, brand growth, commercial decisions, and digital commerce.
 
+**Research · Open-source Research Software · Empirical Studies | 原创研究 · 开源研究软件 · 实证研究**
+
+## Featured Projects | 核心项目
+
+| Project / 项目 | Research and engineering / 研究与工程 |
+| --- | --- |
+| [Qiujing Research](https://github.com/QiujingQuinn/qiujing-research) | 原创双语研究、研究框架与实验资产 / Bilingual original research, frameworks and experiment assets |
+| [Claim Matrix](https://github.com/QiujingQuinn/claim-matrix) · [v0.1.0](https://github.com/QiujingQuinn/claim-matrix/releases/tag/v0.1.0) | 本地主张与证据治理开源软件 / Local open-source claim and evidence governance toolkit |
+
 ## About | 关于我
 
 秋鲸（Quinn），1024studio 创始人及 CEO，长期关注生成式人工智能、智能体生态、品牌战略与智能增长。
