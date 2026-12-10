@@ -17,9 +17,9 @@ Exploring how AI reshapes information discovery, brand growth, commercial decisi
 
 ## About | 关于我
 
-秋鲸（Quinn），1024studio 创始人及 CEO，长期关注生成式人工智能、智能体生态、品牌战略与智能增长。
+秋鲸（Quinn），长期关注生成式人工智能、智能体生态、品牌战略与智能增长。
 
-Quinn is the founder and CEO of 1024studio, with a research focus on generative AI, agent ecosystems, brand strategy, and intelligent growth.
+Quinn's research focuses on generative AI, agent ecosystems, brand strategy, and intelligent growth.
 
 ## Research Interests | 研究方向
 
