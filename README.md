@@ -51,6 +51,16 @@ Original research articles, technical analyses, industry observations, research 
 
 研究配套脚本，不是独立软件发行；原文报告的合成验证不等于真实业务效果。 / Research companion scripts, not a standalone software release; reported synthetic validation does not establish real business outcomes.
 
+## Open-source Software | 开源软件
+
+**[Claim Matrix](https://github.com/QiujingQuinn/claim-matrix)** · [v0.1.0](https://github.com/QiujingQuinn/claim-matrix/releases/tag/v0.1.0) · 2026-12-10
+
+本地主张与证据治理工具：带版本及适用范围的主张登记、发布规则预检、证据映射、依赖查询和中英文界面。软件检查登记规则，不自动判定证据真伪或证明 GEO 效果。
+
+An offline claim and evidence governance toolkit with versioned and scoped claims, publication-rule checks, evidence mappings, dependency queries and a bilingual interface. It checks registered rules rather than establishing evidence authenticity or GEO effectiveness.
+
+[研究原文 / Research basis](https://github.com/QiujingQuinn/qiujing-research/tree/main/GEO/engineering-practice/05) · [安装与使用 / Install and use](https://github.com/QiujingQuinn/claim-matrix/blob/v0.1.0/README.md) · [许可 / Licensing](https://github.com/QiujingQuinn/claim-matrix/blob/v0.1.0/LICENSING.md)
+
 ## Research Principles | 研究原则
 
 证据驱动、技术严谨、独立思考、商业应用价值与长期研究视角。
