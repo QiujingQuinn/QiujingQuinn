@@ -57,6 +57,7 @@ Original research articles, technical analyses, industry observations, research 
 ### Research Code | 研究代码
 
 - [Claim Matrix 验证程序 / Validator](https://github.com/QiujingQuinn/qiujing-research/blob/main/GEO/engineering-practice/05/validate_claim_matrix.py) · [合成数据 / Synthetic fixture](https://github.com/QiujingQuinn/qiujing-research/blob/main/GEO/engineering-practice/05/claim-matrix.synthetic.json)
+- [GEO 研究数据契约与复算校验器 / GEO research data contract and recomputation validator](https://github.com/QiujingQuinn/qiujing-research/blob/main/GEO/engineering-practice/06/repro/README.md) · [研究原文 / Study](https://github.com/QiujingQuinn/qiujing-research/blob/main/GEO/engineering-practice/06/research-data-contract.md) · [English](https://github.com/QiujingQuinn/qiujing-research/blob/main/GEO/engineering-practice/06/research-data-contract.en.md)
 
 研究配套脚本，不是独立软件发行；原文报告的合成验证不等于真实业务效果。 / Research companion scripts, not a standalone software release; reported synthetic validation does not establish real business outcomes.
 
