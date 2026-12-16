@@ -15,6 +15,17 @@ Exploring how AI reshapes information discovery, commercial decision-making, ind
 | [Qiujing Research](https://github.com/QiujingQuinn/qiujing-research) | 原创双语研究、研究框架与实验资产 / Bilingual original research, frameworks and experiment assets |
 | [Claim Matrix](https://github.com/QiujingQuinn/claim-matrix) · [v0.1.0](https://github.com/QiujingQuinn/claim-matrix/releases/tag/v0.1.0) | 本地主张与证据治理开源软件 / Local open-source claim and evidence governance toolkit |
 
+## Selected Research | 代表性研究
+
+以下为已发表研究的精选入口；研究类型、证据及验证状态以原文为准。 / Selected published studies; see each article for research type, evidence and validation status.
+
+| 研究 / Study | 研究重点 / Focus | 全文 / Full text |
+| --- | --- | --- |
+| 企业 GEO 研究数据契约 / GEO Research Data Contract | 研究数据标准与可复算工程参考 / Research data standards and a recomputation reference design | [中文](https://github.com/QiujingQuinn/qiujing-research/blob/main/GEO/engineering-practice/06/research-data-contract.md) · [English](https://github.com/QiujingQuinn/qiujing-research/blob/main/GEO/engineering-practice/06/research-data-contract.en.md) |
+| 从 GEO 到 AEO / From GEO to AEO | 个人智能体与企业可服务性 / Personal agents and enterprise serviceability | [中文](https://github.com/QiujingQuinn/qiujing-research/blob/main/AEO/01/geo-to-aeo-personal-agents.md) · [English](https://github.com/QiujingQuinn/qiujing-research/blob/main/AEO/01/geo-to-aeo-personal-agents.en.md) |
+| 微信小微 AEO 研究 / WeChat Xiaowei and AEO | 超级 APP、生态能力转化与服务网络 / Super apps, ecosystem capability transformation and service networks | [中文](https://github.com/QiujingQuinn/qiujing-research/blob/main/AEO/03/wechat-xiaowei-aeo.md) · [English](https://github.com/QiujingQuinn/qiujing-research/blob/main/AEO/03/wechat-xiaowei-aeo.en.md) |
+| 智能体时代的互联网商业权力迁移 / Commercial Power in the Agentic Internet | 产业战略与商业控制点分析 / Industry strategy and commercial control-point analysis | [中文](https://github.com/QiujingQuinn/qiujing-research/blob/main/Intelligent-Business/01/agentic-internet-commercial-power.md) · [English](https://github.com/QiujingQuinn/qiujing-research/blob/main/Intelligent-Business/01/agentic-internet-commercial-power.en.md) |
+
 ## About | 关于我
 
 秋鲸（Quinn），长期关注生成式人工智能、智能体生态、品牌战略与智能增长，并研究智能商业及智能生活生态的演进。
@@ -50,6 +61,7 @@ Original research articles, technical analyses, industry observations, research 
 - [GEO 研究 | Generative Engine Optimization Research](https://github.com/QiujingQuinn/qiujing-research/tree/main/GEO)
 - [AEO 研究 | Agent Ecosystem Optimization Research](https://github.com/QiujingQuinn/qiujing-research/tree/main/AEO)
 - [AI 购物与智能体商业 | AI Shopping & Agentic Commerce Research](https://github.com/QiujingQuinn/qiujing-research/tree/main/Agentic-Commerce)
+- [智能商业与产业战略 | Intelligent Business and Industry Strategy](https://github.com/QiujingQuinn/qiujing-research/tree/main/Intelligent-Business)
 
 ### Research Assets | 研究资产
 
