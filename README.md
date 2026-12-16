@@ -1,10 +1,10 @@
 # 秋鲸 Quinn
 
-**Generative AI & Agentic Business Researcher | 生成式 AI 与智能商业研究者**
+**AI Researcher | Intelligent Business & Intelligent Living | 人工智能研究者：智能商业与智能生活**
 
-研究人工智能如何重构信息发现、品牌增长、商业决策与交易体系。
+研究人工智能如何重构信息发现、商业决策、产业生态与人类未来的生活和工作方式。
 
-Exploring how AI reshapes information discovery, brand growth, commercial decisions, and digital commerce.
+Exploring how AI reshapes information discovery, commercial decision-making, industry ecosystems, and the future of everyday life and work.
 
 **Research · Open-source Research Software · Empirical Studies | 原创研究 · 开源研究软件 · 实证研究**
 
@@ -17,9 +17,9 @@ Exploring how AI reshapes information discovery, brand growth, commercial decisi
 
 ## About | 关于我
 
-秋鲸（Quinn），长期关注生成式人工智能、智能体生态、品牌战略与智能增长。
+秋鲸（Quinn），长期关注生成式人工智能、智能体生态、品牌战略与智能增长，并研究智能商业及智能生活生态的演进。
 
-Quinn's research focuses on generative AI, agent ecosystems, brand strategy, and intelligent growth.
+Quinn's research focuses on generative AI, agent ecosystems, brand strategy, intelligent growth, and the evolution of intelligent business and living ecosystems.
 
 ## Research Interests | 研究方向
 
@@ -31,6 +31,8 @@ Quinn's research focuses on generative AI, agent ecosystems, brand strategy, and
 | AI Search & Knowledge Engineering | AI 搜索与知识工程 |
 | Agentic Commerce | 智能体商业 |
 | Brand Strategy & Intelligent Growth | 品牌战略与智能增长 |
+| Intelligent Business & Industry Strategy | 智能商业与产业战略 |
+| Intelligent Living & Software–Hardware Ecosystems | 智能生活与软硬件生态 |
 | Global AI Industry & Ecosystems | 全球 AI 产业与平台生态 |
 
 AEO 在本研究中是 Agent Ecosystem Optimization 的工作定义，区别于 Answer Engine Optimization（答案引擎优化）。
